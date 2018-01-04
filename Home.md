@@ -1,0 +1,11 @@
+# UNDER CONSTRUCTION
+
+Welcome to the PHP7 Mongo Driver wiki!
+First of all thanks to all of you for the support you are giving/you'll give to this library.
+The purpose of this library is to provide an easy-to-use library to connect/query with your mongo databases.
+
+The library offers basic usage and advanced usage so it can feat every need.
+
+# WIKI Structure
+1. [Getting Started](https://github.com/ThomasSquall/PHP7MongoDriver/wik/getting_started)
+2. [Connect to your mongo database](https://github.com/ThomasSquall/PHP7MongoDriver/wik/connect)
