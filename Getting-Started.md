@@ -4,7 +4,7 @@ To use the library you need php7 or superior and you need to install the mongodb
 
 Command:
 
-```
+``` sh
 $ sudo pecl install mongodb
 ```
 
@@ -29,8 +29,8 @@ And the add the following line:
 To your require field of composer.json.
 
 Next is time to install all the dependencies. To do that run the following command inside you project root folder (the one where the composer.json file is located):
-```
-composer install
+``` sh
+$ composer install
 ```
 
 If everything went good (and it should) you now just need to load you composer autoload placed inside the vendor folder.
