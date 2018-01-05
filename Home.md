@@ -10,3 +10,4 @@ The library offers basic usage and advanced usage so it can feat every need.
 1. [Getting Started](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Getting-Started)
 2. [Connect to your mongo database](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Connect-to-your-database)
 3. [Insert documents into collection](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Insert-documents-into-a-collection)
+4. [Retrieve documents from collection](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Find-documents-from-a-collection)
