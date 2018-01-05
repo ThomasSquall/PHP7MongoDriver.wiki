@@ -53,3 +53,5 @@ $ composer install
 ```
 
 Now you are done :D
+
+**[Next](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Connect-to-your-database)** 
