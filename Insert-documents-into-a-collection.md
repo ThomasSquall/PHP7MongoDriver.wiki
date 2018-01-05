@@ -1,4 +1,4 @@
-## Insert documents to a collection
+## Insert documents into a collection
 
 Once you have instantiated your adapter you are ready to populate your database.
 
