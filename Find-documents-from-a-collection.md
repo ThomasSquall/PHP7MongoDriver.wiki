@@ -37,5 +37,4 @@ echo "Nationality: $person->nationalyty<br><hr>"
 ```
 
 **NB:** In both cases the returned object is a \MongoDriver\Result object which can be iterated like an array.
-
 This is why with the findOne method you still need to use it as an array.
