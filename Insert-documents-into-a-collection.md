@@ -1,3 +1,7 @@
+**[Previous](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Connect-to-your-database)**
+|
+**[Next](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Find-documents-from-a-collection)**
+
 ## Insert documents into a collection
 
 Once you have instantiated your adapter you are ready to populate your database.
