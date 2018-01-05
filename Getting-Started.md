@@ -1,3 +1,5 @@
+**[Next](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Connect-to-your-database)** 
+
 ## Getting Started
 
 To use the library you need php7 or superior and you need to install the mongodb pecl library: https://pecl.php.net/package/mongodb
