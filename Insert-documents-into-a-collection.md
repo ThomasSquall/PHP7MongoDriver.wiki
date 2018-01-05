@@ -83,3 +83,6 @@ $person = new Person('Another', 'Awesome', 'Developer');
 
 $adapter->bulkInsert('people', [$thomas, $another]); // people is the collection
 ```
+
+**NB:** If the collection does not exist it will be automatically generated.
+**NBx2:** You can add objects containing different fields, the collection will automatically fit, but it's not suggested as it will be difficult to work with them later.
