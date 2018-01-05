@@ -1,3 +1,7 @@
+**[Previous](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Getting-Started)**
+|
+**[Next](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Insert-documents-into-a-collection)**
+
 ## Connect to your database
 To connect the application to your mongo database you should first retrieve the connection string.
 The format for connection strings is:
