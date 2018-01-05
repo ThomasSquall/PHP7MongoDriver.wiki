@@ -8,4 +8,4 @@ The library offers basic usage and advanced usage so it can feat every need.
 
 # WIKI Structure
 1. [Getting Started](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Getting-Started)
-2. [Connect to your mongo database](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/connect)
+2. [Connect to your mongo database](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Connect-to-your-database)
