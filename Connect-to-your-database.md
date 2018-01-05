@@ -26,3 +26,6 @@ Or simply select the db during the connection:
 ``` php
 $adapter->connect("mongodb://localhost:2017", "myDatabase");
 ```
+**[Previous](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Getting-Started)**
+|
+**[Next](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Insert-documents-into-a-collection)**
