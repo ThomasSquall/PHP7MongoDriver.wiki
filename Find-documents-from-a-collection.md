@@ -1,3 +1,5 @@
+**[Previous](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Insert-documents-into-a-collection)**
+
 ## Find documents from a collection
 
 As per insert, what you need is an adapter an nothing else.
