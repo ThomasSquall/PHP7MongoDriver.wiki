@@ -1,4 +1,6 @@
 **[Previous](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Insert-documents-into-a-collection)**
+|
+**[Next](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Listing-all-the-collections)**
 
 ## Find documents from a collection
 
@@ -42,3 +44,5 @@ echo "Nationality: $person->nationalyty<br><hr>"
 This is why with the findOne method you still need to use it as an array.
 
 **[Previous](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Insert-documents-into-a-collection)**
+|
+**[Next](https://github.com/ThomasSquall/PHP7MongoDriver/wiki/Listing-all-the-collections)**
